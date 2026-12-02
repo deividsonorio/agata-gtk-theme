@@ -101,7 +101,37 @@ stage {
   background-color: transparent;
 }
 
-#menu-search-entry, .notification StEntry, .menu #notification StEntry, .popup-menu #notification StEntry, #notification StEntry {
+#menu-search-entry {
+  min-height: 24px;
+  padding: 6px 9px;
+  border-radius: 6px;
+  border: 1px solid #4C566A;
+  background-color: #242A35;
+  color: #ECEFF4;
+  caret-color: #ECEFF4;
+  selected-color: #ECEFF4;
+  selection-background-color: #88C0D0;
+  caret-size: 1px;
+  transition-duration: 200ms;
+  transition-property: background-color, border-color, color, box-shadow;
+}
+#menu-search-entry:focus,
+#menu-search-entry:hover {
+  background-color: #242A35;
+  border-color: #88C0D0;
+}
+#menu-search-entry:insensitive {
+  border-color: transparent;
+  background-color: rgba(255, 255, 255, 0.05);
+  color: rgba(255, 255, 255, 0.5);
+}
+#menu-search-entry StIcon.capslock-warning {
+  icon-size: 16px;
+  warning-color: #FBC02D;
+  padding: 0 6px;
+}
+
+.notification StEntry, .menu #notification StEntry, .popup-menu #notification StEntry, #notification StEntry {
   padding: 3px 12px;
   min-height: 24px;
   caret-size: 1px;
@@ -113,25 +143,22 @@ stage {
   border: 2px solid transparent;
   background-color: rgba(255, 255, 255, 0.05);
 }
-
-#menu-search-entry:focus, .notification StEntry:focus, .menu #notification StEntry:focus, .popup-menu #notification StEntry:focus, #notification StEntry:focus, #menu-search-entry:hover, .notification StEntry:hover, .menu #notification StEntry:hover, .popup-menu #notification StEntry:hover, #notification StEntry:hover {
+.notification StEntry:focus, .menu #notification StEntry:focus, .popup-menu #notification StEntry:focus, #notification StEntry:focus,
+.notification StEntry:hover, .menu #notification StEntry:hover, .popup-menu #notification StEntry:hover, #notification StEntry:hover {
   color: #ECEFF4;
   background-color: rgba(255, 255, 255, 0.05);
   border: 2px solid #81A1C1;
 }
-
-#menu-search-entry:insensitive, .notification StEntry:insensitive, .menu #notification StEntry:insensitive, .popup-menu #notification StEntry:insensitive, #notification StEntry:insensitive {
+.notification StEntry:insensitive, .menu #notification StEntry:insensitive, .popup-menu #notification StEntry:insensitive, #notification StEntry:insensitive {
   border: 2px solid transparent;
   background-color: rgba(255, 255, 255, 0.05);
   color: rgba(255, 255, 255, 0.5);
 }
-
-#menu-search-entry StIcon.capslock-warning, .notification StEntry StIcon.capslock-warning, .menu #notification StEntry StIcon.capslock-warning, .popup-menu #notification StEntry StIcon.capslock-warning, #notification StEntry StIcon.capslock-warning {
+.notification StEntry StIcon.capslock-warning, .menu #notification StEntry StIcon.capslock-warning, .popup-menu #notification StEntry StIcon.capslock-warning, #notification StEntry StIcon.capslock-warning {
   icon-size: 16px;
   warning-color: #FBC02D;
   padding: 0 6px;
 }
-
 StScrollView.vfade {
   -st-vfade-offset: 0px;
 }
@@ -1537,6 +1564,7 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
 
 .menu-category-button {
   padding: 6px;
+  spacing: 4px;
   border-radius: 8px;
 }
 
@@ -1555,12 +1583,9 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
   color: rgba(255, 255, 255, 0.5);
 }
 
-.menu-category-button-label:ltr {
-  padding-left: 6px;
-}
-
+.menu-category-button-label:ltr,
 .menu-category-button-label:rtl {
-  padding-right: 6px;
+  padding: 0;
 }
 
 .menu-selected-app-box {
@@ -1584,25 +1609,17 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
   margin-bottom: 6px;
 }
 
+.menu-application-button-description {
+  font-size: 0.85em;
+  color: #B8C0CE;
+}
+
 .menu-search-box:ltr {
   padding-left: 30px;
 }
 
 .menu-search-box-rtl {
   padding-right: 30px;
-}
-
-#menu-search-entry {
-  width: 250px;
-  height: 15px;
-  font-weight: normal;
-  caret-color: #ECEFF4;
-  border-radius: 9999px;
-}
-
-.menu-search-entry-icon {
-  icon-size: 1em;
-  color: #ECEFF4;
 }
 
 .info-osd {
@@ -2250,6 +2267,7 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
   background-color: transparent;
   border: none;
   border-radius: 0;
+  margin-bottom: 6px;
 }
 
 .user-label {
@@ -2257,6 +2275,8 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
   font-size: 1em;
   font-weight: bold;
   margin: 0px;
+  text-align: center;
+  width: 100%;
 }
 
 .desklet {
@@ -2388,63 +2408,11 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
 }
 
 
-/* Agata Cinnamon menu colors — color-only overrides; preserve original layout */
-.menu,
-.popup-menu,
-.popup-combo-menu,
-.menu .popup-menu-content,
-.popup-menu .popup-menu-content,
-.popup-combo-menu .popup-menu-content {
-  background-color: #2E3440;
-  color: #ECEFF4;
+/* Agata Cinnamon — menu sidebar: no hard vertical divider */
+.appmenu-sidebar {
+  border-right-width: 0;
+  border-color: transparent;
 }
-.menu StLabel,
-.popup-menu StLabel,
-.popup-combo-menu StLabel {
-  color: #ECEFF4;
-}
-.menu-favorites-box,
-.menu-places-box,
-.menu-categories-box,
-.menu-applications-inner-box,
-.menu-applications-outer-box {
-  color: #ECEFF4;
-}
-.menu-favorites-button,
-.menu-places-button,
-.menu-category-button,
-.menu-category-button-label,
-.menu-application-button,
-.menu-application-button-label,
-.menu-selected-app-title,
-.menu-selected-app-description {
-  color: #ECEFF4;
-}
-.menu-category-button-hover,
-.menu-category-button-selected,
-.menu-application-button-selected,
-.menu-application-button:highlighted {
-  background-color: #434C5E;
-  color: #ECEFF4;
-}
-.menu-category-button-greyed,
-.menu .popup-inactive-menu-item,
-.popup-menu .popup-inactive-menu-item {
-  color: #D8DEE9;
-}
-#menu-search-entry,
-.menu #menu-search-entry {
-  background-color: #242A35;
-  color: #ECEFF4;
-  caret-color: #ECEFF4;
-  border-color: #88C0D0;
-}
-.menu-search-entry-icon,
-.menu-arrow,
-.popup-menu-arrow {
-  color: #ECEFF4;
-}
-
 
 /* Agata Cinnamon 6.4 menu palette — color-only rules based on Mint-X structure */
 .menu {
@@ -2499,98 +2467,91 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
 }
 
 
-/* Agata Cinnamon 6.6+ menu layout — geometry based on Mint-X-Aqua */
+/* Agata Cinnamon 6.6+ menu layout — geometry based on Soul-Dark */
 .appmenu-background .popup-menu-content {
   padding: 0;
 }
 .appmenu-main-box {
-  spacing: 10px;
+  spacing: 0;
 }
 .appmenu-right-box {
-  spacing: 5px;
-  padding: 10px 10px;
-}
-.appmenu-search-box {
-  spacing: 10px;
+  spacing: 6px;
+  padding: 12px 12px;
 }
 .appmenu-categories-applications-box {
-  spacing: 15px;
-  padding: 10px 10px;
+  spacing: 18px;
 }
 .appmenu-categories-applications-box:top {
-  padding-top: 5px;
+  padding-top: 6px;
 }
 .appmenu-applications-box {
-  padding-right: 5px;
+  padding-right: 6px;
 }
-.appmenu-system-box {
-  spacing: 10px;
+.appmenu-search-box {
+  spacing: 12px;
 }
 .appmenu-sidebar {
-  padding: 10px 0px;
+  margin: 12px 0;
+  padding: 0 6px;
   spacing: 5px;
-  border: 1px solid;
-  border-radius: 4px 0 0 4px;
   border-right-width: 1px;
+  border-color: #4C566A;
+}
+.appmenu-sidebar .popup-menu-item {
+  margin: 0 6px;
+  padding: 6px 0;
 }
 .appmenu-application-button-label:ltr {
-  padding-left: 5px;
+  padding-left: 6px;
 }
 .appmenu-application-button-label:rtl {
-  padding-right: 5px;
-}
-.appmenu-application-button-description {
-  font-size: 0.9em;
+  padding-right: 6px;
 }
 .appmenu-application-button-description:ltr {
-  padding-left: 5px;
+  padding-left: 6px;
+  font-size: 0.85em;
 }
 .appmenu-application-button-description:rtl {
-  padding-right: 5px;
+  padding-right: 6px;
+  font-size: 0.85em;
+}
+.appmenu-search-entry-icon {
+  icon-size: 1.091em;
 }
 .appmenu-sidebar-button {
-  padding: 4px 1em;
+  padding: 6px;
+  spacing: 6px;
+  border-radius: 6px;
+  border: 1px solid transparent;
 }
 .appmenu-system-button {
   padding: 8px;
-  border-radius: 9999px;
+  border-radius: 6px;
 }
 .appmenu-application-button {
-  padding: 7px;
-  max-width: 10px;
-}
-.appmenu-application-button:highlighted {
-  font-weight: bold;
+  padding: 6px;
+  spacing: 10px;
+  border-radius: 6px;
 }
 .appmenu-application-button-selected {
-  padding: 7px;
-  border-radius: 4px;
-  max-width: 10px;
-}
-.appmenu-application-button-selected:highlighted {
-  font-weight: bold;
+  padding: 6px;
+  border-radius: 6px;
 }
 .appmenu-category-button {
-  padding: 7px;
-}
-.appmenu-category-button-greyed {
-  padding: 7px;
-  font-style: italic;
+  padding: 6px;
+  spacing: 8px;
+  border-radius: 6px;
 }
 .appmenu-category-button-selected {
-  padding: 7px;
-  border-radius: 4px;
+  padding: 6px;
+  spacing: 8px;
+  border-radius: 6px;
 }
-.appmenu-category-button-label:ltr {
-  padding-left: 5px;
+.appmenu-application-button-selected {
+  padding: 6px;
+  spacing: 10px;
+  border-radius: 6px;
 }
-.appmenu-category-button-label:rtl {
-  padding-right: 5px;
-}
-.appmenu-search-entry-icon {
-  icon-size: 1em;
-}
-
 
 /* Agata Cinnamon 6.6+ menu colors — palette-specific values */
 .appmenu-background,
@@ -2599,7 +2560,7 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
   color: #ECEFF4;
 }
 .appmenu-sidebar {
-  background-color: #242A35;
+  background-color: #2E3440;
   color: #ECEFF4;
   border-color: #4C566A;
 }
@@ -2649,13 +2610,124 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
   color: #ECEFF4;
 }
 #appmenu-search-entry {
+  min-height: 24px;
+  border-radius: 6px;
+  padding: 6px 9px;
+  border: 1px solid #4C566A;
   background-color: #242A35;
   color: #ECEFF4;
   caret-color: #ECEFF4;
-  selection-background-color: #88C0D0;
   selected-color: #ECEFF4;
-  border: 1px solid #88C0D0;
+  selection-background-color: #88C0D0;
+  caret-size: 1px;
+  transition-duration: 200ms;
+  transition-property: background-color, border-color, color, box-shadow;
+}
+#appmenu-search-entry:focus,
+#appmenu-search-entry:hover {
+  background-color: #242A35;
+  border-color: #88C0D0;
 }
 #appmenu-search-entry StLabel.hint-text {
   color: #D8DEE9;
+}
+
+
+/* Agata Cinnamon — new-menu internal spacing and sidebar separators */
+.appmenu-sidebar .popup-separator-menu-item {
+  height: 0;
+  margin: 6px 12px;
+  padding: 0;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-color: rgba(236, 239, 244, 0.12);
+  background-color: transparent;
+}
+
+/* Keep icon/text spacing consistent across the new menu. */
+.appmenu-category-button,
+.appmenu-application-button,
+.appmenu-sidebar-button {
+  spacing: 8px;
+}
+
+/* Agata Cinnamon — final new-menu geometry corrections */
+
+/* Keep the sidebar visually continuous with the main menu. */
+.appmenu-sidebar {
+  background-color: #2E3440;
+  border-right-width: 0;
+  border-right-color: transparent;
+}
+
+/* Center the user identity as a vertical widget: avatar above name. */
+.appmenu-sidebar-user-box {
+  width: 100%;
+  spacing: 6px;
+  text-align: center;
+}
+
+.user-widget.vertical {
+  width: 100%;
+}
+
+.user-widget.vertical .user-widget-label {
+  width: 100%;
+  text-align: center;
+  color: #ECEFF4;
+  font-weight: 700;
+  font-size: 1.182em;
+}
+
+
+
+/* Agata Cinnamon — application item geometry stabilization
+ *
+ * Keep the label/description at zero internal padding, matching
+ * Soul-Dark's layout. The button itself owns the icon/text spacing.
+ * Explicitly give normal and selected states the same box geometry
+ * so selecting an application cannot move its contents.
+ */
+.appmenu-application-button,
+.appmenu-application-button-selected {
+  padding: 6px;
+  spacing: 10px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+}
+
+.appmenu-application-button-label:ltr,
+.appmenu-application-button-label:rtl,
+.appmenu-application-button-description:ltr,
+.appmenu-application-button-description:rtl {
+  padding-left: 0;
+  padding-right: 0;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* Keep the selected state visual-only: no geometry changes. */
+.appmenu-application-button-selected {
+  padding: 6px;
+  spacing: 10px;
+  border: 1px solid transparent;
+}
+
+/* Soul-Dark user-avatar geometry: rounded avatar with breathing room
+ * handled by the existing vertical user-widget spacing in Agata.
+ */
+.user-icon {
+  border-radius: 6px;
+}
+
+.user-icon StIcon {
+  padding: 0;
+  border: none;
+  border-radius: 6px;
+}
+
+.user-icon.user-avatar {
+  border: none;
+  border-radius: 6px;
+  background-size: cover;
 }

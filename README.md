@@ -1,6 +1,6 @@
 # Agata GTK Theme
 
-**v1.1.2**
+**v1.1.3**
 
 Agata is a modern desktop theme for **GTK 3 and GTK 4**, with matching styles for **GNOME Shell, Cinnamon, XFCE** and other GTK-based applications.
 
