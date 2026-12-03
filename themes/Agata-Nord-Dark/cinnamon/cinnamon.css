@@ -2466,91 +2466,126 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
   color: #ECEFF4;
 }
 
-
-/* Agata Cinnamon 6.6+ menu layout — geometry based on Soul-Dark */
+/* Agata Cinnamon — appmenu base geometry reconstructed from Soul-Dark */
 .appmenu-background .popup-menu-content {
   padding: 0;
 }
+
+/* Same common box geometry as Soul-Dark. */
+.appmenu-category-button-greyed,
+.appmenu-category-button-selected,
+.appmenu-category-button,
+.appmenu-application-button-selected,
+.appmenu-application-button,
+.appmenu-sidebar-button {
+  padding: 6px;
+  spacing: 4px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  transition-duration: 200ms;
+  transition-property: background-color, border-color, color, box-shadow;
+}
+
 .appmenu-main-box {
   spacing: 0;
 }
+
 .appmenu-right-box {
   spacing: 6px;
   padding: 12px 12px;
 }
+
 .appmenu-categories-applications-box {
   spacing: 18px;
 }
 .appmenu-categories-applications-box:top {
   padding-top: 6px;
 }
+
 .appmenu-applications-box {
   padding-right: 6px;
 }
+
 .appmenu-search-box {
   spacing: 12px;
 }
+
 .appmenu-sidebar {
   margin: 12px 0;
   padding: 0 6px;
-  spacing: 5px;
-  border-right-width: 1px;
-  border-color: #4C566A;
+  spacing: 4px;
+  border-right-width: 0;
+  border-right-color: transparent;
 }
+
 .appmenu-sidebar .popup-menu-item {
   margin: 0 6px;
   padding: 6px 0;
 }
-.appmenu-application-button-label:ltr {
-  padding-left: 6px;
+
+.appmenu-sidebar .popup-separator-menu-item {
+  height: 0;
+  margin: 6px 12px;
+  padding: 0;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  background-color: transparent;
 }
-.appmenu-application-button-label:rtl {
-  padding-right: 6px;
-}
-.appmenu-application-button-description:ltr {
-  padding-left: 6px;
-  font-size: 0.85em;
-}
-.appmenu-application-button-description:rtl {
-  padding-right: 6px;
-  font-size: 0.85em;
-}
-.appmenu-search-entry-icon {
-  icon-size: 1.091em;
-}
-.appmenu-sidebar-button {
-  padding: 6px;
-  spacing: 6px;
+
+.appmenu-sidebar .appmenu-system-button {
+  padding: 8.4px;
+  margin-top: 12px;
+  border: 1px solid transparent;
   border-radius: 6px;
+  transition-duration: 200ms;
+  transition-property: background-color, border-color, box-shadow;
+}
+
+.appmenu-system-box {
+  spacing: 12px;
+}
+
+.appmenu-sidebar-button {
+  padding: 3px 6px;
+  margin: 0 6px;
+  font-style: italic;
+}
+
+.appmenu-application-button,
+.appmenu-application-button-selected {
+  padding: 6px;
+  spacing: 10px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+}
+
+.appmenu-application-button-label,
+.appmenu-category-button-label {
+  padding: 0;
+}
+
+.appmenu-application-button-label:ltr,
+.appmenu-application-button-label:rtl,
+.appmenu-application-button-description:ltr,
+.appmenu-application-button-description:rtl {
+  padding-left: 0;
+  padding-right: 0;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.appmenu-application-button-description {
+  font-size: 0.85em;
+}
+
+.appmenu-application-button-selected {
+  padding: 6px;
+  spacing: 10px;
   border: 1px solid transparent;
 }
-.appmenu-system-button {
-  padding: 8px;
-  border-radius: 6px;
-}
-.appmenu-application-button {
-  padding: 6px;
-  spacing: 10px;
-  border-radius: 6px;
-}
-.appmenu-application-button-selected {
-  padding: 6px;
-  border-radius: 6px;
-}
-.appmenu-category-button {
-  padding: 6px;
-  spacing: 8px;
-  border-radius: 6px;
-}
-.appmenu-category-button-selected {
-  padding: 6px;
-  spacing: 8px;
-  border-radius: 6px;
-}
-.appmenu-application-button-selected {
-  padding: 6px;
-  spacing: 10px;
-  border-radius: 6px;
+
+.appmenu-search-entry-icon {
+  icon-size: 1.091em;
 }
 
 /* Agata Cinnamon 6.6+ menu colors — palette-specific values */
@@ -2632,8 +2667,7 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
   color: #D8DEE9;
 }
 
-
-/* Agata Cinnamon — new-menu internal spacing and sidebar separators */
+/* Agata Cinnamon — validated sidebar separator */
 .appmenu-sidebar .popup-separator-menu-item {
   height: 0;
   margin: 6px 12px;
@@ -2642,22 +2676,6 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
   border-bottom-style: solid;
   border-color: rgba(236, 239, 244, 0.12);
   background-color: transparent;
-}
-
-/* Keep icon/text spacing consistent across the new menu. */
-.appmenu-category-button,
-.appmenu-application-button,
-.appmenu-sidebar-button {
-  spacing: 8px;
-}
-
-/* Agata Cinnamon — final new-menu geometry corrections */
-
-/* Keep the sidebar visually continuous with the main menu. */
-.appmenu-sidebar {
-  background-color: #2E3440;
-  border-right-width: 0;
-  border-right-color: transparent;
 }
 
 /* Center the user identity as a vertical widget: avatar above name. */
@@ -2677,57 +2695,4 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
   color: #ECEFF4;
   font-weight: 700;
   font-size: 1.182em;
-}
-
-
-
-/* Agata Cinnamon — application item geometry stabilization
- *
- * Keep the label/description at zero internal padding, matching
- * Soul-Dark's layout. The button itself owns the icon/text spacing.
- * Explicitly give normal and selected states the same box geometry
- * so selecting an application cannot move its contents.
- */
-.appmenu-application-button,
-.appmenu-application-button-selected {
-  padding: 6px;
-  spacing: 10px;
-  border: 1px solid transparent;
-  border-radius: 6px;
-}
-
-.appmenu-application-button-label:ltr,
-.appmenu-application-button-label:rtl,
-.appmenu-application-button-description:ltr,
-.appmenu-application-button-description:rtl {
-  padding-left: 0;
-  padding-right: 0;
-  margin-left: 0;
-  margin-right: 0;
-}
-
-/* Keep the selected state visual-only: no geometry changes. */
-.appmenu-application-button-selected {
-  padding: 6px;
-  spacing: 10px;
-  border: 1px solid transparent;
-}
-
-/* Soul-Dark user-avatar geometry: rounded avatar with breathing room
- * handled by the existing vertical user-widget spacing in Agata.
- */
-.user-icon {
-  border-radius: 6px;
-}
-
-.user-icon StIcon {
-  padding: 0;
-  border: none;
-  border-radius: 6px;
-}
-
-.user-icon.user-avatar {
-  border: none;
-  border-radius: 6px;
-  background-size: cover;
 }
