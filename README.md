@@ -263,17 +263,18 @@ The appearance may vary depending on the desktop environment, GTK version, compo
 
 ---
 
-## What's New in v1.1.2
+## What's New in v1.1.4
 
-- Redesigned GNOME Shell component architecture for GNOME 46–51.
-- GNOME Shell components now use version-specific implementations.
-- Improved GNOME 48, 49, 50 and 51 compatibility.
-- Fixed GNOME Shell dialog button colors.
-- Fixed GNOME Shell Quick Settings disabled-arrow appearance.
-- Fixed Cinnamon notification colors.
-- Updated GNOME Shell installation logic to select the appropriate component set automatically.
-- Tested across GNOME 46–51.
-- Additional testing on Cinnamon and XFCE systems.
+- Improve Cinnamon 6.x CSS coverage
+    - Add missing calendar selectors for event dots and non-today selected days (.calendar-day-event-dot*, .calendar-not-today) for Cinnamon 6.4+.
+    - Add styles for the newer media keys OSD, workspace switch OSD indicators, and resize popup, matching the existing OSD appearance.
+    - Add Cinnamon 6.x on-screen keyboard (vkeyboard) and word suggestion styling while keeping legacy keyboard selectors.
+    - Add IBus candidate popup styling.
+    - Add corner bar applet styling.
+    - Add support for newer Cinnamon dialog classes (dialog/message/prompt/polkit/audio device selection) while keeping legacy modal/run dialog selectors.
+    - Add grouped window list notification badge and scrollbox button styling, plus missing appmenu container selectors.
+    - Replace the debug red/green workspace thumbnail indicator border with theme accent colors.
+    - Fix the authentication/password prompt: make the password label, hint text, and peek-password icon readable in the light theme, style the capslock warning icon, and set a stable password entry width so the field no longer grows while typing.
 
 ---
 
