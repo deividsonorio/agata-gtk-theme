@@ -8130,7 +8130,7 @@ window#whiskermenu-window > frame > border {
 
 /* Keep XFCE panel symbolic icons legible in Agata-Gruvbox-Light */
 .xfce4-panel.background {
-  background-color: rgba(236, 239, 244, 0.96);
+  background-color: rgba(251, 241, 199, 0.96);
   color: #3c3836;
 }
 .xfce4-panel.background image {
@@ -8150,7 +8150,7 @@ window#whiskermenu-window,
 window#whiskermenu-window.background {
   border-radius: 0;
   box-shadow: none;
-  border: 1px solid #C8D0DC;
+  border: 1px solid #D5C4A1;
   margin: 0;
   background-clip: padding-box;
 }
@@ -8160,7 +8160,7 @@ window#whiskermenu-window.background {
   border-radius: 0;
   box-shadow: none;
   margin: 0;
-  border: 1px solid #C8D0DC;
+  border: 1px solid #D5C4A1;
 }
 
 /* Agata XFCE / Xubuntu 26.10: opaque, square Whisker Menu surface */
