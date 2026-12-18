@@ -1,6 +1,6 @@
 # Agata GTK Theme
 
-**v1.1.4**
+**v1.1.5**
 
 Agata is a modern desktop theme for **GTK 3 and GTK 4**, with matching styles for **GNOME Shell, Cinnamon, XFCE** and other GTK-based applications.
 
@@ -260,6 +260,21 @@ Agata has been tested on the following systems:
 | Linux Mint Cinnamon 22.3 | Cinnamon |
 
 The appearance may vary depending on the desktop environment, GTK version, compositor and installed extensions.
+
+---
+
+## What's New in v1.1.5
+
+- Fix GTK 3 theme parsing errors (e.g. `Theme parsing error: gtk.css: Junk at end of value for background-color` when launching Nemo)
+    - Remove the unsupported `!important` flag from the dialog button rules in the GTK 3 and GTK 4 stylesheets. The GTK CSS parser does not accept it, which invalidated those declarations.
+- Fix GTK 4 theme parsing errors
+    - Replace the GTK 3-only `gtkmix()` color function with the equivalent precomputed colors (Chromium window/header bar backdrops and sidebar pane banners).
+    - Fix the invalid `filter: Opacity(var(0.35))` value on disabled expander row arrows.
+    - Fix the malformed `border-radius` on the header bar title bar.
+- Fix the color swatch "add color" button selector (`colorswatch#add-color-button`) in all themes. It had been accidentally replaced by a color hex value, which made the selector invalid in some themes and ineffective in the others.
+- Xfce Panel color correction for the Gruvbox Light theme (panel background and border colors).
+
+If you installed a previous version, reinstall the theme with `install.sh` to get the fixes.
 
 ---
 

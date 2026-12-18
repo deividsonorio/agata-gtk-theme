@@ -4371,7 +4371,7 @@ row.expander image.expander-row-arrow:dir(rtl) {
 }
 
 row.expander image.expander-row-arrow:disabled {
-  filter: Opacity(var(0.35));
+  filter: Opacity(0.35);
 }
 
 row.expander:checked image.expander-row-arrow {
@@ -5132,25 +5132,25 @@ colorchooser colorswatch:hover {
   box-shadow: 0 0 0 2px #81A1C1;
 }
 
-colorswatch#3B4252-color-button {
+colorswatch#add-color-button {
   border-radius: 12px 0 0 12px;
   color: #2E3440;
 }
 
-colorswatch#3B4252-color-button:only-child {
+colorswatch#add-color-button:only-child {
   border-radius: 12px;
 }
 
-colorswatch#3B4252-color-button overlay {
+colorswatch#add-color-button overlay {
   background-color: rgba(46, 52, 64, 0.05);
 }
 
-colorswatch#3B4252-color-button overlay:hover {
+colorswatch#add-color-button overlay:hover {
   background-color: rgba(46, 52, 64, 0.12);
   box-shadow: none;
 }
 
-colorswatch#3B4252-color-button overlay:active {
+colorswatch#add-color-button overlay:active {
   background-color: rgba(46, 52, 64, 0.3);
 }
 
@@ -6780,7 +6780,7 @@ window.background.chromium {
 }
 
 window.background.chromium:backdrop {
-  background-color: gtkmix(#2E3440, #ECEFF4, 10%);
+  background-color: #d9dce2;
 }
 
 window.background.chromium headerbar.header-bar.titlebar {
@@ -6788,11 +6788,11 @@ window.background.chromium headerbar.header-bar.titlebar {
   background-color: #ECEFF4;
   color: #2E3440;
   box-shadow: inset 0 1px rgba(46, 52, 64, 0.1);
-  border-radius: 18px rgba(0, 0, 0, 0.75) 0 0;
+  border-radius: 18px 18px 0 0;
 }
 
 window.background.chromium headerbar.header-bar.titlebar:backdrop {
-  background-color: gtkmix(#2E3440, #ECEFF4, 6%);
+  background-color: #e1e4e9;
   color: rgba(46, 52, 64, 0.5);
 }
 
@@ -7237,12 +7237,12 @@ toolbarview.undershoot-bottom scrolledwindow > undershoot.bottom {
 }
 
 .sidebar-pane banner > revealer > widget {
-  background-color: gtkmix(#81A1C1, #ECEFF4, 30%);
+  background-color: #ccd8e5;
   color: #2E3440;
 }
 
 .sidebar-pane banner > revealer > widget:backdrop {
-  background-color: gtkmix(#81A1C1, #ECEFF4, 30%);
+  background-color: #ccd8e5;
 }
 
 .sidebar-pane:dir(ltr), .sidebar-pane:dir(ltr) banner > revealer > widget, .sidebar-pane.end:dir(rtl), .sidebar-pane.end:dir(rtl) banner > revealer > widget {
@@ -7361,13 +7361,13 @@ toolbarview.undershoot-bottom scrolledwindow > undershoot.bottom {
 
 .content-pane .sidebar-pane banner > revealer > widget,
 .sidebar-pane .content-pane banner > revealer > widget {
-  background-color: gtkmix(#81A1C1, #E5E9F0, 30%);
+  background-color: #c7d3e2;
   color: #2E3440;
 }
 
 .content-pane .sidebar-pane banner > revealer > widget:backdrop,
 .sidebar-pane .content-pane banner > revealer > widget:backdrop {
-  background-color: gtkmix(#81A1C1, #E5E9F0, 30%);
+  background-color: #c7d3e2;
 }
 
 .content-pane .sidebar-pane:dir(ltr), .content-pane .sidebar-pane:dir(ltr) banner > revealer > widget, .content-pane .sidebar-pane.end:dir(rtl), .content-pane .sidebar-pane.end:dir(rtl) banner > revealer > widget,
@@ -7886,19 +7886,19 @@ button {
 .dialog-action-area button,
 .dialog-action-area .button,
 window.dialog button {
-  background-color: #D8DEE9 !important;
-  color: #2E3440 !important;
-  border-color: #C5CCD8 !important;
+  background-color: #D8DEE9;
+  color: #2E3440;
+  border-color: #C5CCD8;
 }
 .dialog-action-area button:hover,
 .dialog-action-area .button:hover,
 window.dialog button:hover {
-  background-color: #E5E9F0 !important;
-  color: #2E3440 !important;
+  background-color: #E5E9F0;
+  color: #2E3440;
 }
 .dialog-action-area button:active,
 .dialog-action-area .button:active,
 window.dialog button:active {
-  background-color: #5E81AC !important;
-  color: #E5E9F0 !important;
+  background-color: #5E81AC;
+  color: #E5E9F0;
 }

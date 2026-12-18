@@ -4011,24 +4011,24 @@ colorswatch overlay:hover {
   box-shadow: 0 0 0 2px #81A1C1;
 }
 
-colorswatch#D8DEE9-color-button {
+colorswatch#add-color-button {
   border-radius: 8px 0 0 8px;
 }
 
-colorswatch#D8DEE9-color-button:only-child {
+colorswatch#add-color-button:only-child {
   border-radius: 8px;
 }
 
-colorswatch#D8DEE9-color-button overlay {
+colorswatch#add-color-button overlay {
   background-color: rgba(255, 255, 255, 0.05);
 }
 
-colorswatch#D8DEE9-color-button overlay:hover {
+colorswatch#add-color-button overlay:hover {
   background-color: rgba(255, 255, 255, 0.12);
   box-shadow: none;
 }
 
-colorswatch#D8DEE9-color-button overlay:active {
+colorswatch#add-color-button overlay:active {
   background-color: rgba(255, 255, 255, 0.3);
 }
 
@@ -8208,19 +8208,19 @@ button {
 .dialog-action-area button,
 .dialog-action-area .button,
 window.dialog button {
-  background-color: #3B4252 !important;
-  color: #ECEFF4 !important;
-  border-color: #4C566A !important;
+  background-color: #3B4252;
+  color: #ECEFF4;
+  border-color: #4C566A;
 }
 .dialog-action-area button:hover,
 .dialog-action-area .button:hover,
 window.dialog button:hover {
-  background-color: #434C5E !important;
-  color: #ECEFF4 !important;
+  background-color: #434C5E;
+  color: #ECEFF4;
 }
 .dialog-action-area button:active,
 .dialog-action-area .button:active,
 window.dialog button:active {
-  background-color: #88C0D0 !important;
-  color: #2E3440 !important;
+  background-color: #88C0D0;
+  color: #2E3440;
 }
