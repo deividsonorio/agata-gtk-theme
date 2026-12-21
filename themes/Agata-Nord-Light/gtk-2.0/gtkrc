@@ -12,19 +12,19 @@
 # order to not mess up the dark theme.
 
 # Text/base
-gtk-color-scheme = "text_color:#FFFFFF\nbase_color:#2C2C2C"
+gtk-color-scheme = "text_color:#2E3440\nbase_color:#E5E9F0"
 # Foreground/background
-gtk-color-scheme = "fg_color:#FFFFFF\nbg_color:#2C2C2C"
+gtk-color-scheme = "fg_color:#2E3440\nbg_color:#ECEFF4"
 # Selected foreground/background
-gtk-color-scheme = "selected_fg_color:#FFFFFF\nselected_bg_color:#5b9bf8"
+gtk-color-scheme = "selected_fg_color:#2E3440\nselected_bg_color:#81A1C1"
 # Titlebar foreground/background
-gtk-color-scheme = "titlebar_fg_color:#FFFFFF\ntitlebar_bg_color:#242424"
+gtk-color-scheme = "titlebar_fg_color:#2E3440\ntitlebar_bg_color:#ECEFF4"
 # Menus
-gtk-color-scheme = "menu_color:#3C3C3C"
+gtk-color-scheme = "menu_color:#D8DEE9"
 # Tooltips foreground/background
-gtk-color-scheme = "tooltip_fg_color:#FFFFFF\ntooltip_bg_color:#464646"
+gtk-color-scheme = "tooltip_fg_color:#2E3440\ntooltip_bg_color:#ECEFF4"
 # Links
-gtk-color-scheme = "link_color:#8AB4F8\nvisited_link_color:#CE93D8"
+gtk-color-scheme = "link_color:#5E81AC\nvisited_link_color:#BA68C8"
 
 # Set GTK settings
 gtk-auto-mnemonics              = 1

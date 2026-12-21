@@ -1,6 +1,6 @@
 # Agata GTK Theme
 
-**v1.1.5**
+**v1.1.6**
 
 Agata is a modern desktop theme for **GTK 3 and GTK 4**, with matching styles for **GNOME Shell, Cinnamon, XFCE** and other GTK-based applications.
 
@@ -260,6 +260,23 @@ Agata has been tested on the following systems:
 | Linux Mint Cinnamon 22.3 | Cinnamon |
 
 The appearance may vary depending on the desktop environment, GTK version, compositor and installed extensions.
+
+---
+
+## What's New in v1.1.6
+
+- Fix the GTK 2 theme in the Light variants
+    - Agata-Nord-Light and Agata-Gruvbox-Light shipped the same GTK 2 files as the Dark variants, so GTK 2 applications (e.g. Eclipse/SWT) rendered dark even with a Light theme selected.
+    - The Light variants now ship a light `gtkrc` color scheme and light-surface GTK 2 assets (buttons, entries, borders, checkboxes and other widgets).
+- Match the GTK 2 theme to each Agata palette (Light and Dark)
+    - The `gtkrc` color scheme now uses the same colors as the GTK 3 theme of each variant (background, base, text, selection, title bar, menu, tooltip and links), instead of generic gray/blue colors.
+    - The accent-colored GTK 2 assets (checked checkboxes, radio buttons, active entries and combo boxes) now use each theme accent: Nord `#81A1C1`, Gruvbox Light `#458588` and Gruvbox Dark `#83A598`.
+- Plank: the dock background now follows the theme background in each variant, instead of the same dark color in all themes.
+- Cinnamon: fix the notification background color in the Gruvbox themes
+    - Gruvbox Light now uses a light Gruvbox cream (`#FBF1C7`) instead of the Nord Light gray-blue.
+    - Gruvbox Dark now uses `#282828`.
+
+If you installed a previous version, reinstall the theme with `install.sh` to get the fixes.
 
 ---
 
