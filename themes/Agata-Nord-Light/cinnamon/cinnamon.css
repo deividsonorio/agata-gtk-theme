@@ -328,7 +328,7 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
   border-radius: 8px;
   background-gradient-direction: none;
   box-shadow: none;
-  background-color: #414141;
+  background-color: #D8DEE9;
   color: rgba(46, 52, 64, 0.7);
 }
 
@@ -2051,7 +2051,7 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
 .menu StScrollView.menu-application-button {
   padding: 3px 0;
   border-radius: 8px;
-  background-color: #414141;
+  background-color: #D8DEE9;
   color: #2E3440;
 }
 
@@ -2624,7 +2624,7 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
   padding: 0 0;
   margin-top: 6px;
   border-radius: 12px;
-  background-color: #414141;
+  background-color: #D8DEE9;
   color: #2E3440;
 }
 
@@ -2660,7 +2660,7 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
   min-height: 80px;
   padding: 12px 18px;
   spacing: 6px;
-  background-color: rgba(0, 0, 0, 0.45);
+  background-color: rgba(229, 233, 240, 0.88);
   border: none;
   border-radius: 0 0 12px 12px;
   color: #2E3440;

@@ -1,6 +1,6 @@
 # Agata GTK Theme
 
-**v1.1.6**
+**v1.1.7**
 
 Agata is a modern desktop theme for **GTK 3 and GTK 4**, with matching styles for **GNOME Shell, Cinnamon, XFCE** and other GTK-based applications.
 
@@ -181,6 +181,14 @@ When enabled, the installer links the selected theme's `gtk-4.0` directory to:
 
 If an existing configuration is found and does not belong to Agata, it is backed up before the new configuration is installed.
 
+The link is independent of the theme selected in your desktop settings. Changing the theme there (for example, from light to dark) does **not** update `~/.config/gtk-4.0`, and GTK 4 applications may then show dark icons on a dark background, or light icons on a light one. After switching variants, point the link to the matching theme (this example assumes a per-user installation):
+
+```bash
+ln -sfn ~/.local/share/themes/Agata-Nord-Dark/gtk-4.0 ~/.config/gtk-4.0
+```
+
+Use `-n` so the existing link is replaced, and only run it if `~/.config/gtk-4.0` is already a link. Then close and reopen the affected applications.
+
 Some libadwaita applications may still ignore parts of a third-party theme depending on the application and installed libadwaita version.
 
 ---
@@ -215,7 +223,7 @@ Remove the GTK 4/libadwaita configuration:
 
 ## Wallpapers
 
-Matching wallpapers are included with the project for the four Agata variants:
+Matching 4K (3840×2160) wallpapers are included with the project for the four Agata variants:
 
 - Nord Dark
 - Nord Light
@@ -260,6 +268,21 @@ Agata has been tested on the following systems:
 | Linux Mint Cinnamon 22.3 | Cinnamon |
 
 The appearance may vary depending on the desktop environment, GTK version, compositor and installed extensions.
+
+---
+
+## What's New in v1.1.7
+
+- New 4K wallpapers
+    - The four wallpapers were replaced with new 3840×2160 versions (the previous ones were Full HD, 1920×1080).
+- Cinnamon: fix unreadable media controls in the Light variants
+    - In Agata-Nord-Light and Agata-Gruvbox-Light, the sound applet player card had a dark gray background with dark text and icons on top of it. It now uses a light surface from each palette, including the track information over the album art.
+    - The same fix applies to the player selection submenu and to the application menu context menu.
+- GTK 4: fix hard-to-see header bar buttons in Velocitty
+    - The header bar of Velocitty terminal windows (background, title, buttons and window controls) now follows the terminal palette instead of the theme colors.
+- Document that changing the desktop theme does not update the GTK 4/libadwaita link (see [GTK 4 and libadwaita](#gtk-4-and-libadwaita)).
+
+If you installed a previous version, reinstall the theme with `install.sh` to get the fixes.
 
 ---
 
